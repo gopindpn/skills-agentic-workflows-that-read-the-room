@@ -47,7 +47,4 @@ call `noop` with a brief reason. If a required file or source cannot be read,
 do not guess or make a partial update; report the task incomplete.
 
 After editing, verify every added claim against its source and ensure the
-proposed change touches only `site/content/github-info.md`. Open one pull
-request against `main` through the configured safe output, with a concise
-summary and a request for Mona to review it before publication. Do not merge
-the pull request or write directly to `main`.
+proposed change touches only `site/content/github-info.md`. Open a pull request for Mona to review through the configured safe output, targeting `main` with a concise summary. Do not merge the pull request or write directly to `main`.
