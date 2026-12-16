@@ -8,7 +8,7 @@ on:
 permissions:
   contents: read
 strict: true
-model: fusion
+model-routing: false
 engine:
   id: copilot
   copilot-sdk: true
